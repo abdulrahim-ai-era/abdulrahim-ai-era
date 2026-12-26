@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abdulrahim-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" /></a>
-  <a href="https://abdulrahimportfolio-ashy.vercel.app/#studio"><img src="https://img.shields.io/badge/Studio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://abdulrahimportfolio-ashy.vercel.app/#studio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" /></a>
   <a href="https://www.linkedin.com/in/abdul-rahim-3a1167378/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.youtube.com/@UndertheLeavesOfficial"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
@@ -83,8 +82,7 @@
 ### 📫 Let's Connect
 
 <p align="center">
-  <a href="https://abdulrahim-portfolio.netlify.app/">🌐 Portfolio</a> ·
-  <a href="https://abdulrahimportfolio-ashy.vercel.app/#studio">🎨 Studio</a> ·
+  <a href="https://abdulrahimportfolio-ashy.vercel.app/#studio">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/abdul-rahim-3a1167378/">💼 LinkedIn</a> ·
   <a href="https://www.youtube.com/@UndertheLeavesOfficial">🎬 YouTube</a>
 </p>
